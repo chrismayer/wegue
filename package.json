@@ -24,14 +24,14 @@
   "dependencies": {
     "@material-design-icons/font": "0.14.15",
     "@mdi/font": "7.4.47",
-    "@vue/compat": "^3.5.22",
-    "axios": "^1.15.0",
+    "@vue/compat": "^3.5.47",
+    "axios": "^1.22.0",
     "canvas-record": "^3.1.0",
     "ol": "10.2.1",
     "proj4": "2.9.0",
     "tiny-emitter": "^2.1.0",
-    "vue": "^3.5.22",
-    "vue-i18n": "^10.0.5",
+    "vue": "^3.5.47",
+    "vue-i18n": "^11.5.1",
     "vuetify": "^3.10.4"
   },
   "devDependencies": {
